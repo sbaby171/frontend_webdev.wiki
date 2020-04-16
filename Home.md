@@ -8,7 +8,7 @@ This repo is dedicated to me learning of front-end web development.
 
 
 
-My (planned) progression: 
+### My (planned) progression: 
 1. Content: You first need the content. Ihis will depend from example to example. 
 2. Layout: It is really important for me (quickly) be about to layout a website. I need the skill of being about to place the content wherever and how ever I like. 
 3. Responsive Layout: A layout adjusts to the users device is important in modern times. 
